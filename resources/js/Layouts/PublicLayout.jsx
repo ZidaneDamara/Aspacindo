@@ -60,10 +60,10 @@ export default function PublicLayout({
             'priceRange': '$$',
             'address': {
                 '@type': 'PostalAddress',
-                'streetAddress': 'Jl. Riau Ujung No 88 A-E',
-                'addressLocality': 'Pekanbaru',
+                'streetAddress': 'Jl. Riau Ujung No.88 A-E, Tampan, Payung Sekaki',
+                'addressLocality': 'Kota Pekanbaru',
                 'addressRegion': 'Riau',
-                'postalCode': '28292',
+                'postalCode': '28291',
                 'addressCountry': 'ID'
             },
             'geo': {

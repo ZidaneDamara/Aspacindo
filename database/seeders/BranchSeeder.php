@@ -15,9 +15,9 @@ class BranchSeeder extends Seeder
                 'slug' => 'aspacindo-kedaton-motor-riau-1-pekanbaru',
                 'region' => 'Pekanbaru',
                 'dealer_type' => '3S',
-                'full_address' => 'Jl. Riau No. 1, Pekanbaru, Riau',
-                'latitude' => 0.53120000,
-                'longitude' => 101.43980000,
+                'full_address' => 'Jl. Riau Ujung No.88 A-E, Tampan, Payung Sekaki, Kota Pekanbaru, Riau 28291',
+                'latitude' => 0.54040000,
+                'longitude' => 101.42410000,
                 'google_maps_url' => 'https://maps.app.goo.gl/KEg7AKyv4n3y7Adh7',
                 'operating_hours' => [
                     'Senin - Sabtu' => '08:00 - 17:00 WIB',
@@ -37,9 +37,9 @@ class BranchSeeder extends Seeder
                 'slug' => 'aspacindo-kedaton-motor-sorek-pelalawan',
                 'region' => 'Pelalawan',
                 'dealer_type' => '3S',
-                'full_address' => 'Jl. Lintas Timur Sorek, Pelalawan, Riau',
-                'latitude' => 0.17420000,
-                'longitude' => 102.04890000,
+                'full_address' => 'Jl. Lintas Sumatera, Engkolan, Sorek Satu, Kec. Pangkalan Kuras, Kabupaten Pelalawan, Riau 28383',
+                'latitude' => 0.14654120,
+                'longitude' => 102.06725670,
                 'google_maps_url' => 'https://maps.app.goo.gl/pyGnMYDyniRJR45o9',
                 'operating_hours' => [
                     'Senin - Sabtu' => '08:00 - 17:00 WIB',
@@ -59,10 +59,10 @@ class BranchSeeder extends Seeder
                 'slug' => 'aspacindo-kedaton-motor-sungai-pagar-kampar',
                 'region' => 'Kampar',
                 'dealer_type' => '3S',
-                'full_address' => 'Jl. Raya Sungai Pagar, Kampar Kiri Hilir, Kampar, Riau',
-                'latitude' => 0.22810000,
-                'longitude' => 101.37120000,
-                'google_maps_url' => 'https://maps.google.com/?q=Aspacindo+Kedaton+Motor+Sungai+Pagar+Kampar',
+                'full_address' => 'Jl. Raya Sungai Petai, Sungai Pagar, Kec. Kampar Kiri Hilir, Kabupaten Kampar, Riau 28462',
+                'latitude' => 0.22104950,
+                'longitude' => 101.36902450,
+                'google_maps_url' => 'https://maps.app.goo.gl/KuizEcag9ynrCWas7',
                 'operating_hours' => [
                     'Senin - Sabtu' => '08:00 - 17:00 WIB',
                     'Minggu' => '09:00 - 14:00 WIB',
@@ -76,10 +76,10 @@ class BranchSeeder extends Seeder
                 'slug' => 'aspacindo-kedaton-motor-tembilahan-indragiri-hilir',
                 'region' => 'Indragiri Hilir',
                 'dealer_type' => '3S',
-                'full_address' => 'Jl. M. Boya No. 12, Tembilahan, Indragiri Hilir, Riau',
+                'full_address' => 'JL. H. Said No.79 RT. 001/ RW. 007 KEL. Tembilahan Kota - Indragiri Hilir',
                 'latitude' => -0.32280000,
                 'longitude' => 103.15540000,
-                'google_maps_url' => 'https://maps.google.com/?q=Aspacindo+Kedaton+Motor+Tembilahan',
+                'google_maps_url' => 'https://maps.google.com/?q=JL.+H.+Said+No.79+RT.+001+RW.+007+Kel.+Tembilahan+Kota,+Indragiri+Hilir,+Riau',
                 'operating_hours' => [
                     'Senin - Sabtu' => '08:00 - 17:00 WIB',
                     'Minggu' => '09:00 - 14:00 WIB',
@@ -93,10 +93,10 @@ class BranchSeeder extends Seeder
                 'slug' => 'aspacindo-kedaton-motor-air-molek-indragiri-hulu',
                 'region' => 'Indragiri Hulu',
                 'dealer_type' => '3S',
-                'full_address' => 'Jl. Jend. Sudirman, Air Molek, Pasir Penyu, Indragiri Hulu, Riau',
-                'latitude' => -0.36420000,
-                'longitude' => 102.29810000,
-                'google_maps_url' => 'https://share.google/BM9HJtM77m1Yvk9Z6',
+                'full_address' => 'Air Molek I, Kec. Pasir Penyu, Kabupaten Indragiri Hulu, Riau 29353',
+                'latitude' => -0.37628500,
+                'longitude' => 102.27859660,
+                'google_maps_url' => 'https://maps.app.goo.gl/Yzz2q8tyb3chKtPp6',
                 'operating_hours' => [
                     'Senin - Sabtu' => '08:00 - 17:00 WIB',
                     'Minggu' => '09:00 - 14:00 WIB',
@@ -115,7 +115,7 @@ class BranchSeeder extends Seeder
                 'slug' => 'aspacindo-kedaton-motor-kandis-siak',
                 'region' => 'Siak',
                 'dealer_type' => '3S',
-                'full_address' => 'Jl. Raya Pekanbaru - Duri Km. 72, Kandis, Siak, Riau',
+                'full_address' => 'Jl. Raya Pekanbaru - Duri Km. 72, Telaga Sam Sam, Kec. Kandis, Kabupaten Siak, Riau 28686',
                 'latitude' => 0.96320000,
                 'longitude' => 101.24120000,
                 'google_maps_url' => 'https://maps.app.goo.gl/km6wEvBVEFXyWinX9',
@@ -137,7 +137,7 @@ class BranchSeeder extends Seeder
                 'slug' => 'aspacindo-kedaton-motor-medan',
                 'region' => 'Medan',
                 'dealer_type' => '3S',
-                'full_address' => 'Jl. S. Parman No. 102, Medan, Sumatera Utara',
+                'full_address' => 'Jl. Williem Iskandar No. 327 A-D, Sidorejo Hilir, Kec. Medan Tembung, Kota Medan, Sumatera Utara 20222',
                 'latitude' => 3.58520000,
                 'longitude' => 98.66450000,
                 'google_maps_url' => 'https://share.google/foXmdNxIQtmXQztJB',
@@ -156,11 +156,9 @@ class BranchSeeder extends Seeder
             ],
         ];
 
-        // Clean out old seeders if needed and insert fresh
-        Branch::query()->delete();
-
+        // Update existing branches by slug to preserve branch IDs and foreign key relations
         foreach ($branches as $branchData) {
-            Branch::create($branchData);
+            Branch::updateOrCreate(['slug' => $branchData['slug']], $branchData);
         }
     }
 }

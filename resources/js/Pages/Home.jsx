@@ -201,50 +201,58 @@ export default function Home({
 
     const fallbackBranches = [
         {
-            name: 'Aspacindo Riau Ujung (Kantor Pusat)',
+            name: 'Aspacindo Kedaton Motor Riau 1 (Pekanbaru)',
             region: 'Pekanbaru',
             dealer_type: '3S',
-            full_address: 'Jl. Riau Ujung No 88 A-E, Tampan, Kec. Payung Sekaki, Pekanbaru, Riau 28292',
-            whatsapp_number: '081262241100',
-            google_maps_url: 'https://maps.google.com/?q=Aspacindo+Kedaton+Motor+Pekanbaru',
+            full_address: 'Jl. Riau Ujung No.88 A-E, Tampan, Payung Sekaki, Kota Pekanbaru, Riau 28291',
+            whatsapp_number: 'https://wa.me/message/EPGP67RFURADH1',
+            google_maps_url: 'https://maps.app.goo.gl/KEg7AKyv4n3y7Adh7',
         },
         {
-            name: 'Aspacindo Pangkalan Kerinci',
+            name: 'Aspacindo Kedaton Motor Sorek (Pelalawan)',
             region: 'Pelalawan',
             dealer_type: '3S',
-            full_address: 'Jl. Lintas Timur, Pangkalan Kerinci, Kab. Pelalawan, Riau',
-            whatsapp_number: '081262241100',
-            google_maps_url: 'https://maps.google.com/?q=Aspacindo+Pangkalan+Kerinci',
+            full_address: 'Jl. Lintas Sumatera, Engkolan, Sorek Satu, Kec. Pangkalan Kuras, Kabupaten Pelalawan, Riau 28383',
+            whatsapp_number: 'https://wa.me/message/FLBM3H5RVWOWF1',
+            google_maps_url: 'https://maps.app.goo.gl/pyGnMYDyniRJR45o9',
         },
         {
-            name: 'Aspacindo Kandis',
-            region: 'Siak',
-            dealer_type: '3S',
-            full_address: 'Jl. Raya Pekanbaru - Duri KM 72, Kandis Kota, Kab. Siak, Riau',
-            whatsapp_number: '081262241100',
-            google_maps_url: 'https://maps.google.com/?q=Aspacindo+Kandis',
-        },
-        {
-            name: 'Aspacindo Bangkinang',
+            name: 'Aspacindo Kedaton Motor Sungai Pagar (Kampar)',
             region: 'Kampar',
             dealer_type: '3S',
-            full_address: 'Jl. Prof. M. Yamin SH, Bangkinang Kota, Kab. Kampar, Riau',
-            whatsapp_number: '081262241100',
-            google_maps_url: 'https://maps.google.com/?q=Aspacindo+Bangkinang',
+            full_address: 'Jl. Raya Sungai Petai, Sungai Pagar, Kec. Kampar Kiri Hilir, Kabupaten Kampar, Riau 28462',
+            whatsapp_number: '6281270003333',
+            google_maps_url: 'https://maps.app.goo.gl/KuizEcag9ynrCWas7',
         },
         {
-            name: 'Aspacindo Air Molek',
+            name: 'Aspacindo Kedaton Motor Tembilahan (Indragiri Hilir)',
+            region: 'Indragiri Hilir',
+            dealer_type: '3S',
+            full_address: 'JL. H. Said No.79 RT. 001/ RW. 007 KEL. Tembilahan Kota - Indragiri Hilir',
+            whatsapp_number: '6281270004444',
+            google_maps_url: 'https://maps.google.com/?q=JL.+H.+Said+No.79+RT.+001+RW.+007+Kel.+Tembilahan+Kota,+Indragiri+Hilir,+Riau',
+        },
+        {
+            name: 'Aspacindo Kedaton Motor Air Molek (Indragiri Hulu)',
             region: 'Indragiri Hulu',
             dealer_type: '3S',
-            full_address: 'Jl. Jenderal Sudirman, Pasir Penyu, Air Molek, Kab. Indragiri Hulu, Riau',
-            whatsapp_number: '081262241100',
-            google_maps_url: 'https://maps.google.com/?q=Aspacindo+Air+Molek',
+            full_address: 'Air Molek I, Kec. Pasir Penyu, Kabupaten Indragiri Hulu, Riau 29353',
+            whatsapp_number: '6285199547759',
+            google_maps_url: 'https://maps.app.goo.gl/Yzz2q8tyb3chKtPp6',
+        },
+        {
+            name: 'Aspacindo Kedaton Motor Kandis (Siak)',
+            region: 'Siak',
+            dealer_type: '3S',
+            full_address: 'Jl. Raya Pekanbaru - Duri Km. 72, Telaga Sam Sam, Kec. Kandis, Kabupaten Siak, Riau 28686',
+            whatsapp_number: 'https://wa.me/message/RQ2KOOYUDDUAH1',
+            google_maps_url: 'https://maps.app.goo.gl/km6wEvBVEFXyWinX9',
         },
         {
             name: 'ASPACINDO KEDATON MOTOR MEDAN',
             region: 'Medan',
             dealer_type: '3S',
-            full_address: 'Jl. S. Parman No. 102, Medan, Sumatera Utara',
+            full_address: 'Jl. Williem Iskandar No. 327 A-D, Sidorejo Hilir, Kec. Medan Tembung, Kota Medan, Sumatera Utara 20222',
             whatsapp_number: '085290906680',
             google_maps_url: 'https://share.google/foXmdNxIQtmXQztJB',
             social_media: {
@@ -735,7 +743,11 @@ export default function Home({
 
                                 <div className="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
                                     <a
-                                        href={`https://wa.me/${(branch.whatsapp_number || '081262241100').replace(/[^0-9]/g, '')}?text=Halo%20Yamaha%20Aspacindo,%20saya%20ingin%20info%20motor%20dan%20servis`}
+                                        href={
+                                            branch.whatsapp_number?.startsWith('http')
+                                                ? branch.whatsapp_number
+                                                : `https://wa.me/${(branch.whatsapp_number || '6281262241100').replace(/\D/g, '').replace(/^0/, '62')}?text=${encodeURIComponent(`Halo ${branch.name}, saya ingin info motor dan servis.`)}`
+                                        }
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="text-xs font-bold text-emerald-600 hover:text-emerald-700 flex items-center gap-1.5"
